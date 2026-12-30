@@ -12,6 +12,6 @@
 - 100 Millas del Bandolero y Snow Running: la portada no da plazos.
 
 ## Pendiente
-- **El Burgo no está en el fichero a propósito.** En la aplicación hay una ficha quitada (`el-burgo-2027`) y otra buena con otro identificador, y saldría una duda falsa. Añadirla cuando se publique la fila 297. Está llena (500).
+- **El Burgo no está en el fichero a propósito.** En la aplicación hay una ficha quitada (`el-burgo-2027`) y otra buena con otro identificador, y saldría una duda falsa. Añadirla cuando se publique la fila 299. Está llena (500).
 - Casi todas las de la federación, sin plazo ni recorridos.
 - Subida de Abades, Ciudadeja, Corbones, Zalamea, Cumbres Cruceñas, Pontones y Ronda.
