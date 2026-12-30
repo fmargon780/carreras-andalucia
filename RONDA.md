@@ -2,7 +2,7 @@
 
 Trabajas solo y empiezas de cero en cada ronda: **no preguntes, decide y deja escrito lo que no hayas podido comprobar.**
 Martes y viernes de madrugada (Francisco, 30-dic-2026). La aplicación lee `novedades.json` hacia las 6:26.
-**Aún no está en marcha:** empieza al publicarse las filas 297 y 298 de `fmargon780/club-tolox-corre`.
+**Aún no está en marcha:** empieza al publicarse la fila 297 de `fmargon780/club-tolox-corre`.
 
 ## Reglas de oro
 1. **Solo datos de carreras.** Este repositorio es público: nunca nombres, listas de inscritos ni resultados de personas.
