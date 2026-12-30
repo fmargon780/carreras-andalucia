@@ -25,7 +25,27 @@
    "inscripcionHasta": "2026-12-20",
    "estado": "agotadas",
    "web": "https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx"
+   "fuente": "https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-09-15T08:00",
+     "hasta": "2026-12-20T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 1050,
+    "ocupadas": 1050,
+    "mirado": "2026-12-30"
+   }
   },
   {
    "id": "manilva-2027",
@@ -50,7 +70,43 @@
    "inscripcionHasta": "2027-01-06",
    "estado": "agotadas",
    "web": "https://www.dorsalchip.es/carrera/2027/1/16/VIII_Trail_Manilva.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/1/16/VIII_Trail_Manilva.aspx"
+   "fuente": "https://www.dorsalchip.es/carrera/2027/1/16/VIII_Trail_Manilva.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-10-13T00:00",
+     "hasta": "2027-01-06T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/16/VIII_Trail_Manilva.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 400,
+    "ocupadas": 400,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "sonrisa-rafa-vertikal-2027",
+   "confirmada": true,
+   "nombre": "La Sonrisa de Rafa Vertikal",
+   "dia": "2027-01-16",
+   "hasta": null,
+   "localidad": "Berrocal",
+   "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
   },
   {
    "id": "capitana-2027",
@@ -75,7 +131,271 @@
    "inscripcionHasta": "2027-01-07",
    "estado": null,
    "web": "https://traildesafiolacapitana.com/",
-   "fuente": "https://traildesafiolacapitana.com/"
+   "fuente": "https://traildesafiolacapitana.com/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-08T21:00",
+     "hasta": "2027-01-07T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/17/14_Desafio_La_Capitana.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 800,
+    "ocupadas": 639,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "adamuz-2027",
+   "confirmada": false,
+   "nombre": "CxM Montes Comunales de Adamuz",
+   "dia": "2027-01-23",
+   "hasta": null,
+   "localidad": "Adamuz",
+   "provincia": "Córdoba",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "sonrisa-rafa-2027",
+   "confirmada": true,
+   "nombre": "XIII CxM La Sonrisa de Rafa",
+   "dia": "2027-01-23",
+   "hasta": null,
+   "localidad": "Berrocal",
+   "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": "2026-11-21",
+   "inscripcionHasta": "2026-12-13",
+   "estado": "cerrada",
+   "web": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/",
+   "fuente": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/"
+  },
+  {
+   "id": "ciudadeja-2027",
+   "confirmada": true,
+   "nombre": "CxM Los Molinos del Ciudadeja",
+   "dia": "2027-01-24",
+   "hasta": null,
+   "localidad": "Las Navas de la Concepción",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 24,
+     "desnivel": null
+    },
+    {
+     "km": 14,
+     "desnivel": null
+    }
+   ],
+   "inscripcionDesde": "2026-10-16",
+   "inscripcionHasta": "2027-01-18",
+   "estado": null,
+   "web": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
+   "fuente": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-10-16T18:00",
+     "hasta": "2027-01-18T23:59",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "alora-2027",
+   "confirmada": true,
+   "nombre": "XI Trail Álora Monte Hacho",
+   "dia": "2027-01-30",
+   "hasta": null,
+   "localidad": "Álora",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://www.dorsalchip.es/carrera/2027/1/30/XI_Trail_Alora_Monte_Hacho.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-02T20:00",
+     "hasta": "2026-12-31T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/30/XI_Trail_Alora_Monte_Hacho.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "polvora-2027",
+   "confirmada": true,
+   "nombre": "VIII CxM La Pólvora",
+   "dia": "2027-01-31",
+   "hasta": null,
+   "localidad": "Cantoria",
+   "provincia": "Almería",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 24,
+     "desnivel": 1160
+    },
+    {
+     "km": 14,
+     "desnivel": 563
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-01-17",
+   "estado": null,
+   "web": "https://trailcantoria.es/",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/1/31/VIII_CxM_La_Polvora.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-10-16T20:00",
+     "hasta": "2027-01-17T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/31/VIII_CxM_La_Polvora.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "snow-running-2027",
+   "confirmada": true,
+   "nombre": "16 Snow Running Sierra Nevada",
+   "dia": "2027-02-06",
+   "hasta": null,
+   "localidad": "Monachil",
+   "provincia": "Granada",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": "https://snowrunning.es/",
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "viboras-2027",
+   "confirmada": true,
+   "nombre": "XIII Víboras Trail",
+   "dia": "2027-02-06",
+   "hasta": null,
+   "localidad": "Algodonales",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 42.3,
+     "desnivel": 2066
+    },
+    {
+     "km": 21,
+     "desnivel": 984
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2026-12-20",
+   "estado": "lista_espera",
+   "web": "https://www.viborastrail.es/",
+   "fuente": "https://www.viborastrail.es/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-15T17:00",
+     "hasta": "2026-12-20T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/6/XIII_Viboras_Trail.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 1070,
+    "ocupadas": null,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "zalamea-2027",
+   "confirmada": true,
+   "nombre": "X CxM Villa de Zalamea la Real",
+   "dia": "2027-02-06",
+   "hasta": null,
+   "localidad": "Zalamea la Real",
+   "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 26,
+     "desnivel": null
+    },
+    {
+     "km": 10,
+     "desnivel": null
+    }
+   ],
+   "inscripcionDesde": "2026-12-04",
+   "inscripcionHasta": "2027-02-03",
+   "estado": null,
+   "web": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/",
+   "fuente": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-04T12:00",
+     "hasta": "2027-02-03T12:00",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "cruces-2027",
@@ -96,7 +416,22 @@
    "inscripcionHasta": "2027-01-29",
    "estado": null,
    "web": "https://www.dorsalchip.es/carrera/2027/2/7/Carrera_Vertical_Acebuche_Kids_y_CV_Subida_a_las_Cruces.aspx",
-   "fuente": "https://es.scribd.com/document/1109378867/"
+   "fuente": "https://es.scribd.com/document/1109378867/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-21T00:00",
+     "hasta": "2027-01-29T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/7/Carrera_Vertical_Acebuche_Kids_y_CV_Subida_a_las_Cruces.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "sierra-blanca-2027",
@@ -110,18 +445,67 @@
    "recorridos": [
     {
      "km": 24.3,
-     "desnivel": 1560
+     "desnivel": 1560,
+     "plazas": 350
     },
     {
      "km": 13.5,
-     "desnivel": 521
+     "desnivel": 521,
+     "plazas": 350
     }
    ],
    "inscripcionDesde": null,
    "inscripcionHasta": null,
    "estado": null,
    "web": "https://sierrablancatrail.com/",
-   "fuente": "https://sierrablancatrail.com/"
+   "fuente": "https://sierrablancatrail.com/",
+   "fuentes": {
+    "recorridos": {
+     "nombre": "la web de la carrera",
+     "web": "https://sierrablancatrail.com/",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "corbones-2027",
+   "confirmada": true,
+   "nombre": "X CxM Corbones Trail",
+   "dia": "2027-02-14",
+   "hasta": null,
+   "localidad": "La Puebla de Cazalla",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 25,
+     "desnivel": null
+    },
+    {
+     "km": 17,
+     "desnivel": null
+    }
+   ],
+   "inscripcionDesde": "2026-11-01",
+   "inscripcionHasta": "2027-02-01",
+   "estado": null,
+   "web": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/",
+   "fuente": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-01T00:00",
+     "hasta": "2027-02-01T14:00",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "montes-malaga-2027",
@@ -150,7 +534,22 @@
    "inscripcionHasta": "2027-01-31",
    "estado": null,
    "web": "https://www.dorsalchip.es/carrera/2027/2/14/III_Trail_Montes_de_Malaga.aspx",
-   "fuente": "https://www.trailmontesdemalaga.com/"
+   "fuente": "https://www.trailmontesdemalaga.com/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-01T20:00",
+     "hasta": "2027-01-31T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/14/III_Trail_Montes_de_Malaga.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "jimera-2027",
@@ -166,228 +565,22 @@
    "inscripcionHasta": "2027-02-13",
    "estado": null,
    "web": "https://web.rockthesport.com/es/event/jimera-tres-trails-2027",
-   "fuente": "https://web.rockthesport.com/es/event/jimera-tres-trails-2027"
-  },
-  {
-   "id": "cartama-2027",
-   "confirmada": true,
-   "nombre": "IX Trail Cártama Homenaje a Superpaco",
-   "dia": "2027-03-14",
-   "hasta": null,
-   "localidad": "Cártama",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [
+   "fuente": "https://web.rockthesport.com/es/event/jimera-tres-trails-2027",
+   "pasos": [
     {
-     "km": 21,
-     "desnivel": 1200
-    },
-    {
-     "km": 12,
-     "desnivel": 700
+     "que": "Inscripción",
+     "desde": "2026-12-14T22:00",
+     "hasta": "2027-02-13T23:59",
+     "pre": false
     }
    ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2027-02-28",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx"
-  },
-  {
-   "id": "casares-2027",
-   "confirmada": true,
-   "nombre": "X CxM Villa de Casares",
-   "dia": "2027-03-27",
-   "hasta": null,
-   "localidad": "Casares",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 25,
-     "desnivel": 1150
-    },
-    {
-     "km": 14,
-     "desnivel": 670
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/jimera-tres-trails-2027",
+     "mirado": "2026-12-30"
     }
-   ],
-   "inscripcionDesde": "2026-12-28",
-   "inscripcionHasta": "2027-03-19",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
-   "fuente": "https://es.scribd.com/document/1111124648/"
-  },
-  {
-   "id": "alfarnatrail-2027",
-   "confirmada": true,
-   "nombre": "III CxM Alfarnatrail",
-   "dia": "2027-04-03",
-   "hasta": null,
-   "localidad": "Alfarnate",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 26,
-     "desnivel": 1600
-    },
-    {
-     "km": 15,
-     "desnivel": 600
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2027-03-30",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx",
-   "fuente": "https://es.scribd.com/document/1110283091/"
-  },
-  {
-   "id": "calamorro-2027",
-   "confirmada": true,
-   "nombre": "XVIII Calamorro Skyrace",
-   "dia": "2027-04-04",
-   "hasta": null,
-   "localidad": "Benalmádena",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 28.5,
-     "desnivel": 2200
-    },
-    {
-     "km": 12,
-     "desnivel": 689
-    }
-   ],
-   "inscripcionDesde": "2026-11-01",
-   "inscripcionHasta": "2027-03-21",
-   "estado": null,
-   "web": "https://web.rockthesport.com/es/event/xviii-calamorro-skyrace",
-   "fuente": "https://rtsfiles.blob.core.windows.net/documentos/8d9ad8b5-eb3f-4723-8882-b6bea410e3d7.pdf"
-  },
-  {
-   "id": "gaucin-backyard-2027",
-   "confirmada": true,
-   "nombre": "Gaucín Backyard Ultra",
-   "dia": "2027-04-10",
-   "hasta": null,
-   "localidad": "Gaucín",
-   "provincia": "Málaga",
-   "porVueltas": true,
-   "recorridos": [
-    {
-     "km": 6.706,
-     "desnivel": null
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2026-12-21",
-   "estado": "cerrada",
-   "web": "https://www.dorsalchip.es/carrera/2027/4/10/Gauc%C3%ADn_Backyard_Ultra_2027.aspx",
-   "fuente": "https://es.scribd.com/document/1102493678/"
-  },
-  {
-   "id": "el-santo-2027",
-   "confirmada": true,
-   "nombre": "VIII CxM El Santo",
-   "dia": "2027-04-10",
-   "hasta": null,
-   "localidad": "Pizarra",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 25,
-     "desnivel": 1500
-    },
-    {
-     "km": 12,
-     "desnivel": 700
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2027-03-28",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx"
-  },
-  {
-   "id": "teba-2027",
-   "confirmada": true,
-   "nombre": "XII Cross Trail Villa de Teba",
-   "dia": "2027-04-24",
-   "hasta": null,
-   "localidad": "Teba",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 30,
-     "desnivel": 1050
-    },
-    {
-     "km": 15,
-     "desnivel": 470
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2027-04-18",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx"
-  },
-  {
-   "id": "viboras-2027",
-   "confirmada": true,
-   "nombre": "XIII Víboras Trail",
-   "dia": "2027-02-06",
-   "hasta": null,
-   "localidad": "Algodonales",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 42.3,
-     "desnivel": 2066
-    },
-    {
-     "km": 21,
-     "desnivel": 984
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2026-12-20",
-   "estado": "lista_espera",
-   "web": "https://www.viborastrail.es/",
-   "fuente": "https://www.viborastrail.es/"
-  },
-  {
-   "id": "alcornocales-2027",
-   "confirmada": true,
-   "nombre": "XII Trail Los Alcornocales",
-   "dia": "2027-04-24",
-   "hasta": null,
-   "localidad": "Jimena de la Frontera",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 23,
-     "desnivel": 700
-    },
-    {
-     "km": 15.5,
-     "desnivel": 400
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2027-04-18",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx"
+   }
   },
   {
    "id": "bandolero-2027",
@@ -419,543 +612,54 @@
    "fuente": "https://www.clubtriton.es/cienmillassb/"
   },
   {
-   "id": "ciudadeja-2027",
+   "id": "canada-lobo-2027",
    "confirmada": true,
-   "nombre": "CxM Los Molinos del Ciudadeja",
-   "dia": "2027-01-24",
+   "nombre": "CxM Cañada del Lobo",
+   "dia": "2027-03-07",
    "hasta": null,
-   "localidad": "Las Navas de la Concepción",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 24,
-     "desnivel": null
-    },
-    {
-     "km": 14,
-     "desnivel": null
-    }
-   ],
-   "inscripcionDesde": "2026-10-16",
-   "inscripcionHasta": "2027-01-18",
-   "estado": null,
-   "web": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
-   "fuente": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/"
-  },
-  {
-   "id": "polvora-2027",
-   "confirmada": true,
-   "nombre": "VIII CxM La Pólvora",
-   "dia": "2027-01-31",
-   "hasta": null,
-   "localidad": "Cantoria",
-   "provincia": "Almería",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 24,
-     "desnivel": 1160
-    },
-    {
-     "km": 14,
-     "desnivel": 563
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": "2027-01-17",
-   "estado": null,
-   "web": "https://trailcantoria.es/",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/1/31/VIII_CxM_La_Polvora.aspx"
-  },
-  {
-   "id": "baena-2027",
-   "confirmada": true,
-   "nombre": "V CxM Sierras de Baena",
-   "dia": "2027-04-18",
-   "hasta": null,
-   "localidad": "Baena",
-   "provincia": "Córdoba",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 22,
-     "desnivel": 1100
-    },
-    {
-     "km": 14.5,
-     "desnivel": 700
-    }
-   ],
-   "inscripcionDesde": "2026-12-10",
-   "inscripcionHasta": "2027-04-04",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx",
-   "fuente": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx"
-  },
-  {
-   "id": "cumbres-crucenas-2027",
-   "confirmada": true,
-   "nombre": "VIII CxM Cumbres Cruceñas",
-   "dia": "2027-04-18",
-   "hasta": null,
-   "localidad": "Villanueva de las Cruces",
-   "provincia": "Huelva",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 21,
-     "desnivel": null
-    },
-    {
-     "km": 12.2,
-     "desnivel": null
-    }
-   ],
-   "inscripcionDesde": "2026-11-18",
-   "inscripcionHasta": "2027-04-13",
-   "estado": null,
-   "web": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/",
-   "fuente": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/"
-  },
-  {
-   "id": "tragamillas-2027",
-   "confirmada": true,
-   "nombre": "II Backyard Ultra Tragamillas",
-   "dia": "2027-06-12",
-   "hasta": null,
-   "localidad": "Dos Hermanas",
-   "provincia": "Sevilla",
-   "porVueltas": true,
-   "recorridos": [
-    {
-     "km": 6.706,
-     "desnivel": 120
-    }
-   ],
-   "inscripcionDesde": "2026-12-22",
-   "inscripcionHasta": "2027-05-15",
-   "estado": null,
-   "web": "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx",
-   "fuente": "https://es.scribd.com/document/1107536531/"
-  },
-  {
-   "id": "pontones-2027",
-   "confirmada": true,
-   "nombre": "Santiago Pontones Trail Weekend",
-   "dia": "2027-09-18",
-   "hasta": null,
-   "localidad": "Santiago-Pontones",
-   "provincia": "Jaén",
-   "porVueltas": false,
-   "recorridos": [
-    {
-     "km": 75,
-     "desnivel": null
-    },
-    {
-     "km": 49,
-     "desnivel": null
-    }
-   ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "califa-2027",
-   "confirmada": true,
-   "nombre": "Califa Mountain Festival",
-   "dia": "2027-10-01",
-   "hasta": "2027-10-03",
-   "localidad": "Cerro Muriano",
-   "provincia": "Córdoba",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "bosques-sur-2027",
-   "confirmada": true,
-   "nombre": "Ultra Bosques del Sur",
-   "dia": "2027-05-29",
-   "hasta": "2027-05-30",
-   "localidad": "Cazorla",
-   "provincia": "Jaén",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": "https://time2run.es/ultra-trail-bosques-del-sur-2027/",
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-tras-aprobacion.pdf"
-  },
-  {
-   "id": "montecorto-2027",
-   "confirmada": true,
-   "nombre": "X Trail XII Pilares",
-   "dia": "2027-03-13",
-   "hasta": null,
-   "localidad": "Montecorto",
+   "localidad": "Torremolinos",
    "provincia": "Málaga",
    "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "alhaurin-luna-2027",
-   "confirmada": true,
-   "nombre": "XI Alhaurín a la Luz de la Luna",
-   "dia": "2027-07-10",
-   "hasta": null,
-   "localidad": "Alhaurín el Grande",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "almargen-2027",
-   "confirmada": true,
-   "nombre": "III CxM Almargen",
-   "dia": "2027-09-11",
-   "hasta": null,
-   "localidad": "Almargen",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "alcaparain-2027",
-   "confirmada": true,
-   "nombre": "CxM Alcaparaín Trail",
-   "dia": "2027-10-10",
-   "hasta": null,
-   "localidad": "Carratraca",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "becerro-2027",
-   "confirmada": true,
-   "nombre": "VI Becerro Trail",
-   "dia": "2027-10-24",
-   "hasta": null,
-   "localidad": "Cuevas del Becerro",
-   "provincia": "Málaga",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "ubrique-2027",
-   "confirmada": true,
-   "nombre": "XIV CxM Sierra de Ubrique",
-   "dia": "2027-03-13",
-   "hasta": null,
-   "localidad": "Ubrique",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "algeciras-capitan-2027",
-   "confirmada": true,
-   "nombre": "II CxM Algeciras Capitán Trail",
-   "dia": "2027-05-02",
-   "hasta": null,
-   "localidad": "Algeciras",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "cerro-verdugo-2027",
-   "confirmada": true,
-   "nombre": "V CxM Cerro Verdugo",
-   "dia": "2027-05-29",
-   "hasta": null,
-   "localidad": "Prado del Rey",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "alfajor-2027",
-   "confirmada": true,
-   "nombre": "Alfajor Trail",
-   "dia": "2027-07-03",
-   "hasta": null,
-   "localidad": "Medina Sidonia",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "venado-2027",
-   "confirmada": true,
-   "nombre": "IX CxM Venado Trail",
-   "dia": "2027-09-26",
-   "hasta": null,
-   "localidad": "Algar",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "pozo-moros-2027",
-   "confirmada": true,
-   "nombre": "XI CxM Trail Pozo de los Moros",
-   "dia": "2027-10-03",
-   "hasta": null,
-   "localidad": "Bornos",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "pueblos-blancos-2027",
-   "confirmada": true,
-   "nombre": "V CxM Trail Pueblos Blancos",
-   "dia": "2027-10-16",
-   "hasta": null,
-   "localidad": "Olvera",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "guadiaro-2027",
-   "confirmada": true,
-   "nombre": "III Trail Valle del Guadiaro",
-   "dia": "2027-11-07",
-   "hasta": null,
-   "localidad": "San Roque",
-   "provincia": "Cádiz",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "corbones-2027",
-   "confirmada": true,
-   "nombre": "X CxM Corbones Trail",
-   "dia": "2027-02-14",
-   "hasta": null,
-   "localidad": "La Puebla de Cazalla",
-   "provincia": "Sevilla",
-   "porVueltas": false,
    "recorridos": [
     {
-     "km": 25,
-     "desnivel": null
+     "km": 23,
+     "desnivel": 1600
     },
     {
-     "km": 17,
-     "desnivel": null
+     "km": 12.5,
+     "desnivel": 600
     }
    ],
-   "inscripcionDesde": "2026-11-01",
-   "inscripcionHasta": "2027-02-01",
-   "estado": null,
-   "web": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/",
-   "fuente": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/"
-  },
-  {
-   "id": "subida-lima-2027",
-   "confirmada": true,
-   "nombre": "X CxM Subida a la Lima",
-   "dia": "2027-03-14",
-   "hasta": null,
-   "localidad": "El Pedroso",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
    "inscripcionDesde": null,
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "calvario-dragon-2027",
-   "confirmada": true,
-   "nombre": "Trail El Calvario del Dragón",
-   "dia": "2027-04-04",
-   "hasta": null,
-   "localidad": "Osuna",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "irippo-2027",
-   "confirmada": true,
-   "nombre": "IV CxM Trail Irippo",
-   "dia": "2027-04-25",
-   "hasta": null,
-   "localidad": "Alcalá de Guadaíra",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "ruta-agua-2027",
-   "confirmada": true,
-   "nombre": "CxM Ruta del Agua",
-   "dia": "2027-06-13",
-   "hasta": null,
-   "localidad": "Guillena",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "la-mocha-2027",
-   "confirmada": true,
-   "nombre": "Night Trail Party La Mocha",
-   "dia": "2027-07-17",
-   "hasta": null,
-   "localidad": "El Cuervo",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "turdetania-2027",
-   "confirmada": true,
-   "nombre": "XVIII Trail Turdetania",
-   "dia": "2027-10-17",
-   "hasta": null,
-   "localidad": "Castilblanco de los Arroyos",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "ronquillo-2027",
-   "confirmada": true,
-   "nombre": "V CxM El Ronquillo",
-   "dia": "2027-10-31",
-   "hasta": null,
-   "localidad": "El Ronquillo",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "huella-alex-2027",
-   "confirmada": true,
-   "nombre": "VIII La Huella de Alex",
-   "dia": "2027-11-14",
-   "hasta": null,
-   "localidad": "Cantillana",
-   "provincia": "Sevilla",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://www.dorsalchip.es/carrera/2027/3/7/III_CxM_Ca%C3%B1ada_del_Lobo.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-03T00:00",
+     "hasta": "2027-03-03T12:00",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.rockthesport.com/es/evento/iv-cxm-mirador-del-lobo/",
+     "mirado": "2026-12-30"
+    },
+    "recorridos": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.rockthesport.com/es/evento/iv-cxm-mirador-del-lobo/",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 700,
+    "ocupadas": null,
+    "mirado": "2026-12-30"
+   }
   },
   {
    "id": "guzman-bueno-2027",
@@ -974,13 +678,117 @@
    "fuente": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027"
   },
   {
-   "id": "adamuz-2027",
-   "confirmada": false,
-   "nombre": "CxM Montes Comunales de Adamuz",
-   "dia": "2027-01-23",
+   "id": "hole-2027",
+   "confirmada": true,
+   "nombre": "XXII HOLE CxM Trail",
+   "dia": "2027-03-13",
    "hasta": null,
-   "localidad": "Adamuz",
-   "provincia": "Córdoba",
+   "localidad": "Ronda",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://www.dorsalchip.es/carrera/2027/3/13/XXII_HOLE_Cxm_Trail_2027.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-01T08:00",
+     "hasta": "2027-02-01T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/13/XXII_HOLE_Cxm_Trail_2027.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "montecorto-2027",
+   "confirmada": true,
+   "nombre": "X Trail XII Pilares",
+   "dia": "2027-03-13",
+   "hasta": null,
+   "localidad": "Montecorto",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "pinsapo-2027",
+   "confirmada": true,
+   "nombre": "XV Pinsapo Trail",
+   "dia": "2027-03-13",
+   "hasta": null,
+   "localidad": "Yunquera",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 35.9,
+     "desnivel": 1831,
+     "plazas": 160
+    },
+    {
+     "km": 22,
+     "desnivel": 1165,
+     "plazas": 160
+    },
+    {
+     "km": 15.5,
+     "desnivel": 756,
+     "plazas": 180
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://www.dorsalchip.es/carrera/2027/3/13/XV_PINSAPO_TRAIL.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2027-01-08T20:00",
+     "hasta": "2027-02-18T21:00",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/pinsapo-trail-yunquera",
+     "mirado": "2026-12-30"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://rtsfiles.blob.core.windows.net/documentos/f9c17920-7c0d-4030-a99f-f8c9c5c8cf5d.pdf",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 500,
+    "ocupadas": null,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "ubrique-2027",
+   "confirmada": true,
+   "nombre": "XIV CxM Sierra de Ubrique",
+   "dia": "2027-03-13",
+   "hasta": null,
+   "localidad": "Ubrique",
+   "provincia": "Cádiz",
    "porVueltas": false,
    "recorridos": [],
    "inscripcionDesde": null,
@@ -1016,80 +824,62 @@
    "inscripcionHasta": "2027-03-04",
    "estado": null,
    "web": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
-   "fuente": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones"
+   "fuente": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-03T09:00",
+     "hasta": "2027-03-04T12:00",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
-   "id": "snow-running-2027",
+   "id": "cartama-2027",
    "confirmada": true,
-   "nombre": "16 Snow Running Sierra Nevada",
-   "dia": "2027-02-06",
+   "nombre": "IX Trail Cártama Homenaje a Superpaco",
+   "dia": "2027-03-14",
    "hasta": null,
-   "localidad": "Monachil",
-   "provincia": "Granada",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": "https://snowrunning.es/",
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "sonrisa-rafa-vertikal-2027",
-   "confirmada": true,
-   "nombre": "La Sonrisa de Rafa Vertikal",
-   "dia": "2027-01-16",
-   "hasta": null,
-   "localidad": "Berrocal",
-   "provincia": "Huelva",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
-  },
-  {
-   "id": "sonrisa-rafa-2027",
-   "confirmada": true,
-   "nombre": "XIII CxM La Sonrisa de Rafa",
-   "dia": "2027-01-23",
-   "hasta": null,
-   "localidad": "Berrocal",
-   "provincia": "Huelva",
-   "porVueltas": false,
-   "recorridos": [],
-   "inscripcionDesde": "2026-11-21",
-   "inscripcionHasta": "2026-12-13",
-   "estado": "cerrada",
-   "web": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/",
-   "fuente": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/"
-  },
-  {
-   "id": "zalamea-2027",
-   "confirmada": true,
-   "nombre": "X CxM Villa de Zalamea la Real",
-   "dia": "2027-02-06",
-   "hasta": null,
-   "localidad": "Zalamea la Real",
-   "provincia": "Huelva",
+   "localidad": "Cártama",
+   "provincia": "Málaga",
    "porVueltas": false,
    "recorridos": [
     {
-     "km": 26,
-     "desnivel": null
+     "km": 21,
+     "desnivel": 1200
     },
     {
-     "km": 10,
-     "desnivel": null
+     "km": 12,
+     "desnivel": 700
     }
    ],
-   "inscripcionDesde": "2026-12-04",
-   "inscripcionHasta": "2027-02-03",
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-02-28",
    "estado": null,
-   "web": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/",
-   "fuente": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/"
+   "web": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-10-01T00:00",
+     "hasta": "2027-02-28T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "morante-2027",
@@ -1108,6 +898,148 @@
    "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
   },
   {
+   "id": "subida-lima-2027",
+   "confirmada": true,
+   "nombre": "X CxM Subida a la Lima",
+   "dia": "2027-03-14",
+   "hasta": null,
+   "localidad": "El Pedroso",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "casares-2027",
+   "confirmada": true,
+   "nombre": "X CxM Villa de Casares",
+   "dia": "2027-03-27",
+   "hasta": null,
+   "localidad": "Casares",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 25,
+     "desnivel": 1150
+    },
+    {
+     "km": 14,
+     "desnivel": 670
+    }
+   ],
+   "inscripcionDesde": "2026-12-28",
+   "inscripcionHasta": "2027-03-19",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
+   "fuente": "https://es.scribd.com/document/1111124648/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-28T22:00",
+     "hasta": "2027-03-19T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 500,
+    "ocupadas": 94,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "alfarnatrail-2027",
+   "confirmada": true,
+   "nombre": "III CxM Alfarnatrail",
+   "dia": "2027-04-03",
+   "hasta": null,
+   "localidad": "Alfarnate",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 26,
+     "desnivel": 1600
+    },
+    {
+     "km": 15,
+     "desnivel": 600
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-03-30",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx",
+   "fuente": "https://es.scribd.com/document/1110283091/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-24T00:00",
+     "hasta": "2027-03-30T14:00",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 800,
+    "ocupadas": 77,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "casarabonela-2027",
+   "confirmada": true,
+   "nombre": "CxM Casarabonela",
+   "dia": "2027-04-03",
+   "hasta": null,
+   "localidad": "Casarabonela",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": "agotadas",
+   "web": null,
+   "fuente": "https://www.dorsalchip.es/carrera/2027/4/3/CxM_Casarabonela_2027.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-11T20:00",
+     "hasta": "2027-03-28T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/3/CxM_Casarabonela_2027.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 600,
+    "ocupadas": 600,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
    "id": "la-zarza-2027",
    "confirmada": true,
    "nombre": "X CxM Minera La Zarza-Perrunal",
@@ -1124,6 +1056,145 @@
    "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
   },
   {
+   "id": "calamorro-2027",
+   "confirmada": true,
+   "nombre": "XVIII Calamorro Skyrace",
+   "dia": "2027-04-04",
+   "hasta": null,
+   "localidad": "Benalmádena",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 28.5,
+     "desnivel": 2200
+    },
+    {
+     "km": 12,
+     "desnivel": 689
+    }
+   ],
+   "inscripcionDesde": "2026-11-01",
+   "inscripcionHasta": "2027-03-21",
+   "estado": null,
+   "web": "https://web.rockthesport.com/es/event/xviii-calamorro-skyrace",
+   "fuente": "https://rtsfiles.blob.core.windows.net/documentos/8d9ad8b5-eb3f-4723-8882-b6bea410e3d7.pdf",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-01T09:00",
+     "hasta": "2027-03-21T23:59",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/xviii-calamorro-skyrace",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "calvario-dragon-2027",
+   "confirmada": true,
+   "nombre": "Trail El Calvario del Dragón",
+   "dia": "2027-04-04",
+   "hasta": null,
+   "localidad": "Osuna",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "el-santo-2027",
+   "confirmada": true,
+   "nombre": "VIII CxM El Santo",
+   "dia": "2027-04-10",
+   "hasta": null,
+   "localidad": "Pizarra",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 25,
+     "desnivel": 1500
+    },
+    {
+     "km": 12,
+     "desnivel": 700
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-03-28",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-01T21:00",
+     "hasta": "2027-03-28T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "gaucin-backyard-2027",
+   "confirmada": true,
+   "nombre": "Gaucín Backyard Ultra",
+   "dia": "2027-04-10",
+   "hasta": null,
+   "localidad": "Gaucín",
+   "provincia": "Málaga",
+   "porVueltas": true,
+   "recorridos": [
+    {
+     "km": 6.706,
+     "desnivel": null
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2026-12-21",
+   "estado": "cerrada",
+   "web": "https://www.dorsalchip.es/carrera/2027/4/10/Gauc%C3%ADn_Backyard_Ultra_2027.aspx",
+   "fuente": "https://es.scribd.com/document/1102493678/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-01T00:00",
+     "hasta": "2026-12-21T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/10/Gauc%C3%ADn_Backyard_Ultra_2027.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "sorteo": true,
+   "plazas": {
+    "total": 250,
+    "ocupadas": null,
+    "mirado": "2026-12-30",
+    "aprox": true
+   }
+  },
+  {
    "id": "aracena-2027",
    "confirmada": true,
    "nombre": "V Sierra de Aracena Trail",
@@ -1135,18 +1206,316 @@
    "recorridos": [
     {
      "km": 70,
-     "desnivel": 3000
+     "desnivel": 3000,
+     "plazas": 150
     },
     {
      "km": 25,
-     "desnivel": 1000
+     "desnivel": 1000,
+     "plazas": 200
     }
    ],
    "inscripcionDesde": null,
    "inscripcionHasta": null,
    "estado": "lista_espera",
    "web": "https://sierradearacenatrail.com/",
-   "fuente": "https://sierradearacenatrail.com/"
+   "fuente": "https://sierradearacenatrail.com/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-11T00:00",
+     "hasta": "2027-04-03T23:59",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la web de la carrera",
+     "web": "https://sierradearacenatrail.com/",
+     "mirado": "2026-12-30"
+    },
+    "recorridos": {
+     "nombre": "la web de la carrera",
+     "web": "https://sierradearacenatrail.com/",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "baena-2027",
+   "confirmada": true,
+   "nombre": "V CxM Sierras de Baena",
+   "dia": "2027-04-18",
+   "hasta": null,
+   "localidad": "Baena",
+   "provincia": "Córdoba",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 22,
+     "desnivel": 1100
+    },
+    {
+     "km": 14.5,
+     "desnivel": 700
+    }
+   ],
+   "inscripcionDesde": "2026-12-10",
+   "inscripcionHasta": "2027-04-04",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-10T12:00",
+     "hasta": "2027-04-04T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "cumbres-crucenas-2027",
+   "confirmada": true,
+   "nombre": "VIII CxM Cumbres Cruceñas",
+   "dia": "2027-04-18",
+   "hasta": null,
+   "localidad": "Villanueva de las Cruces",
+   "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 21,
+     "desnivel": null
+    },
+    {
+     "km": 12.2,
+     "desnivel": null
+    }
+   ],
+   "inscripcionDesde": "2026-11-18",
+   "inscripcionHasta": "2027-04-13",
+   "estado": null,
+   "web": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/",
+   "fuente": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-18T20:00",
+     "hasta": "2027-04-13T23:59",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "alcornocales-2027",
+   "confirmada": true,
+   "nombre": "XII Trail Los Alcornocales",
+   "dia": "2027-04-24",
+   "hasta": null,
+   "localidad": "Jimena de la Frontera",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 23,
+     "desnivel": 700
+    },
+    {
+     "km": 15.5,
+     "desnivel": 400
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-04-18",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-05T20:00",
+     "hasta": "2027-04-18T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 800,
+    "ocupadas": 235,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "teba-2027",
+   "confirmada": true,
+   "nombre": "XII Cross Trail Villa de Teba",
+   "dia": "2027-04-24",
+   "hasta": null,
+   "localidad": "Teba",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 30,
+     "desnivel": 1050
+    },
+    {
+     "km": 15,
+     "desnivel": 470
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-04-18",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-26T00:00",
+     "hasta": "2027-04-18T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "irippo-2027",
+   "confirmada": true,
+   "nombre": "IV CxM Trail Irippo",
+   "dia": "2027-04-25",
+   "hasta": null,
+   "localidad": "Alcalá de Guadaíra",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "tolox-2027",
+   "confirmada": true,
+   "nombre": "CxM Tolox Corazón de la Sierra de las Nieves",
+   "dia": "2027-04-25",
+   "hasta": null,
+   "localidad": "Tolox",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://www.dorsalchip.es/carrera/2027/4/25/CxM_Tolox.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-26T18:00",
+     "hasta": "2026-12-26T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/25/CxM_Tolox.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 500,
+    "ocupadas": null,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "algeciras-capitan-2027",
+   "confirmada": true,
+   "nombre": "II CxM Algeciras Capitán Trail",
+   "dia": "2027-05-02",
+   "hasta": null,
+   "localidad": "Algeciras",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "XFQJ73m95toNVG38xziq",
+   "confirmada": true,
+   "nombre": "101 km de La Legión (101 de Ronda)",
+   "dia": "2027-05-08",
+   "hasta": "2027-05-09",
+   "localidad": "Ronda",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://lalegion101.com/",
+   "pasos": [
+    {
+     "que": "Preinscripción",
+     "desde": null,
+     "hasta": "2027-01-11T23:59",
+     "pre": true
+    },
+    {
+     "que": "Inscripción por equipos",
+     "desde": "2027-01-16T10:00",
+     "hasta": null,
+     "pre": false
+    },
+    {
+     "que": "Inscripción individual",
+     "desde": "2027-01-30T10:00",
+     "hasta": null,
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la web de la carrera",
+     "web": "https://lalegion101.com/",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "puntademo-2027",
@@ -1156,6 +1525,38 @@
    "hasta": null,
    "localidad": "Punta Umbría",
    "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "bosques-sur-2027",
+   "confirmada": true,
+   "nombre": "Ultra Bosques del Sur",
+   "dia": "2027-05-29",
+   "hasta": "2027-05-30",
+   "localidad": "Cazorla",
+   "provincia": "Jaén",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": "https://time2run.es/ultra-trail-bosques-del-sur-2027/",
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-tras-aprobacion.pdf"
+  },
+  {
+   "id": "cerro-verdugo-2027",
+   "confirmada": true,
+   "nombre": "V CxM Cerro Verdugo",
+   "dia": "2027-05-29",
+   "hasta": null,
+   "localidad": "Prado del Rey",
+   "provincia": "Cádiz",
    "porVueltas": false,
    "recorridos": [],
    "inscripcionDesde": null,
@@ -1181,6 +1582,63 @@
    "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
   },
   {
+   "id": "tragamillas-2027",
+   "confirmada": true,
+   "nombre": "II Backyard Ultra Tragamillas",
+   "dia": "2027-06-12",
+   "hasta": null,
+   "localidad": "Dos Hermanas",
+   "provincia": "Sevilla",
+   "porVueltas": true,
+   "recorridos": [
+    {
+     "km": 6.706,
+     "desnivel": 120
+    }
+   ],
+   "inscripcionDesde": "2026-12-22",
+   "inscripcionHasta": "2027-05-15",
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx",
+   "fuente": "https://es.scribd.com/document/1107536531/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-22T10:00",
+     "hasta": "2027-05-15T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx",
+     "mirado": "2026-12-30"
+    }
+   },
+   "plazas": {
+    "total": 280,
+    "ocupadas": 54,
+    "mirado": "2026-12-30"
+   }
+  },
+  {
+   "id": "ruta-agua-2027",
+   "confirmada": true,
+   "nombre": "CxM Ruta del Agua",
+   "dia": "2027-06-13",
+   "hasta": null,
+   "localidad": "Guillena",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
    "id": "guadiana-2027",
    "confirmada": true,
    "nombre": "Milla Vertical Castillo San Marcos y CxM del Guadiana",
@@ -1188,6 +1646,54 @@
    "hasta": "2027-07-03",
    "localidad": "Sanlúcar de Guadiana",
    "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "alfajor-2027",
+   "confirmada": true,
+   "nombre": "Alfajor Trail",
+   "dia": "2027-07-03",
+   "hasta": null,
+   "localidad": "Medina Sidonia",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "alhaurin-luna-2027",
+   "confirmada": true,
+   "nombre": "XI Alhaurín a la Luz de la Luna",
+   "dia": "2027-07-10",
+   "hasta": null,
+   "localidad": "Alhaurín el Grande",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "la-mocha-2027",
+   "confirmada": true,
+   "nombre": "Night Trail Party La Mocha",
+   "dia": "2027-07-17",
+   "hasta": null,
+   "localidad": "El Cuervo",
+   "provincia": "Sevilla",
    "porVueltas": false,
    "recorridos": [],
    "inscripcionDesde": null,
@@ -1213,6 +1719,79 @@
    "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
   },
   {
+   "id": "almargen-2027",
+   "confirmada": true,
+   "nombre": "III CxM Almargen",
+   "dia": "2027-09-11",
+   "hasta": null,
+   "localidad": "Almargen",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "pontones-2027",
+   "confirmada": true,
+   "nombre": "Santiago Pontones Trail Weekend",
+   "dia": "2027-09-18",
+   "hasta": null,
+   "localidad": "Santiago-Pontones",
+   "provincia": "Jaén",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 75,
+     "desnivel": null
+    },
+    {
+     "km": 49,
+     "desnivel": null
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "venado-2027",
+   "confirmada": true,
+   "nombre": "IX CxM Venado Trail",
+   "dia": "2027-09-26",
+   "hasta": null,
+   "localidad": "Algar",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "califa-2027",
+   "confirmada": true,
+   "nombre": "Califa Mountain Festival",
+   "dia": "2027-10-01",
+   "hasta": "2027-10-03",
+   "localidad": "Cerro Muriano",
+   "provincia": "Córdoba",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
    "id": "valverde-2027",
    "confirmada": true,
    "nombre": "XIII CxM Ciudad de Valverde",
@@ -1220,6 +1799,86 @@
    "hasta": null,
    "localidad": "Valverde del Camino",
    "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "pozo-moros-2027",
+   "confirmada": true,
+   "nombre": "XI CxM Trail Pozo de los Moros",
+   "dia": "2027-10-03",
+   "hasta": null,
+   "localidad": "Bornos",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "alcaparain-2027",
+   "confirmada": true,
+   "nombre": "CxM Alcaparaín Trail",
+   "dia": "2027-10-10",
+   "hasta": null,
+   "localidad": "Carratraca",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "pueblos-blancos-2027",
+   "confirmada": true,
+   "nombre": "V CxM Trail Pueblos Blancos",
+   "dia": "2027-10-16",
+   "hasta": null,
+   "localidad": "Olvera",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "turdetania-2027",
+   "confirmada": true,
+   "nombre": "XVIII Trail Turdetania",
+   "dia": "2027-10-17",
+   "hasta": null,
+   "localidad": "Castilblanco de los Arroyos",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "becerro-2027",
+   "confirmada": true,
+   "nombre": "VI Becerro Trail",
+   "dia": "2027-10-24",
+   "hasta": null,
+   "localidad": "Cuevas del Becerro",
+   "provincia": "Málaga",
    "porVueltas": false,
    "recorridos": [],
    "inscripcionDesde": null,
@@ -1245,6 +1904,38 @@
    "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
   },
   {
+   "id": "ronquillo-2027",
+   "confirmada": true,
+   "nombre": "V CxM El Ronquillo",
+   "dia": "2027-10-31",
+   "hasta": null,
+   "localidad": "El Ronquillo",
+   "provincia": "Sevilla",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "guadiaro-2027",
+   "confirmada": true,
+   "nombre": "III Trail Valle del Guadiaro",
+   "dia": "2027-11-07",
+   "hasta": null,
+   "localidad": "San Roque",
+   "provincia": "Cádiz",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
    "id": "odiel-2027",
    "confirmada": true,
    "nombre": "III Desafío del Odiel",
@@ -1252,6 +1943,22 @@
    "hasta": null,
    "localidad": "Huelva",
    "provincia": "Huelva",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": null,
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+  },
+  {
+   "id": "huella-alex-2027",
+   "confirmada": true,
+   "nombre": "VIII La Huella de Alex",
+   "dia": "2027-11-14",
+   "hasta": null,
+   "localidad": "Cantillana",
+   "provincia": "Sevilla",
    "porVueltas": false,
    "recorridos": [],
    "inscripcionDesde": null,
