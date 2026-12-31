@@ -1,6 +1,6 @@
 {
  "version": 1,
- "hecha": "2026-12-30",
+ "hecha": "2026-12-31",
  "carreras": [
   {
    "id": "alhaurin-de-la-torre-2027",
@@ -38,13 +38,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 1050,
     "ocupadas": 1050,
-    "mirado": "2026-12-30"
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -83,13 +88,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/1/16/VIII_Trail_Manilva.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/16/VIII_Trail_Manilva.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 400,
     "ocupadas": 400,
-    "mirado": "2026-12-30"
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -106,7 +116,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "capitana-2027",
@@ -144,13 +161,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/1/17/14_Desafio_La_Capitana.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/17/14_Desafio_La_Capitana.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 800,
-    "ocupadas": 639,
-    "mirado": "2026-12-30"
+    "ocupadas": 646,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -162,12 +184,46 @@
    "localidad": "Adamuz",
    "provincia": "Córdoba",
    "porVueltas": false,
-   "recorridos": [],
+   "recorridos": [
+    {
+     "km": 27,
+     "desnivel": 1400
+    },
+    {
+     "km": 14,
+     "desnivel": 620
+    }
+   ],
    "inscripcionDesde": null,
    "inscripcionHasta": null,
-   "estado": null,
-   "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "estado": "agotadas",
+   "web": "https://masatletismo.com/2026/12/02/2027-01-23-24-nos-acercamos-a-lo-400-inscritos-para-el-trail-montes-comunales-2027-adamuz-no-lo-dejes-para-el-final-trail-corto-largo-y-senderimo/",
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://masatletismo.com/2026/12/02/2027-01-23-24-nos-acercamos-a-lo-400-inscritos-para-el-trail-montes-comunales-2027-adamuz-no-lo-dejes-para-el-final-trail-corto-largo-y-senderimo/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://masatletismo.com/2026/12/02/2027-01-23-24-nos-acercamos-a-lo-400-inscritos-para-el-trail-montes-comunales-2027-adamuz-no-lo-dejes-para-el-final-trail-corto-largo-y-senderimo/",
+     "mirado": "2026-12-31"
+    }
+   },
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": null,
+     "hasta": "2027-01-11T23:59",
+     "pre": false
+    }
+   ],
+   "plazas": {
+    "total": 500,
+    "ocupadas": null,
+    "mirado": "2026-12-31"
+   }
   },
   {
    "id": "sonrisa-rafa-2027",
@@ -178,12 +234,48 @@
    "localidad": "Berrocal",
    "provincia": "Huelva",
    "porVueltas": false,
-   "recorridos": [],
+   "recorridos": [
+    {
+     "km": 22.5,
+     "desnivel": 1500,
+     "plazas": 350
+    },
+    {
+     "km": 12.65,
+     "desnivel": 700,
+     "plazas": 450
+    }
+   ],
    "inscripcionDesde": "2026-11-21",
    "inscripcionHasta": "2026-12-13",
-   "estado": "cerrada",
+   "estado": null,
    "web": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/",
-   "fuente": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/"
+   "fuente": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/",
+     "mirado": "2026-12-31"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://inscripciones.croniussport.es/inscripcion/xiii-cxm-la-sonrisa-de-rafa/ficheros/?filetype=reglamento&lang=es",
+     "mirado": "2026-11-22"
+    }
+   },
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-11-21T20:00",
+     "hasta": "2026-12-13T20:00",
+     "pre": false
+    }
+   ]
   },
   {
    "id": "ciudadeja-2027",
@@ -222,6 +314,11 @@
      "nombre": "la página de inscripción",
      "web": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
      "mirado": "2026-12-30"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/",
+     "mirado": "2026-12-30"
     }
    }
   },
@@ -252,7 +349,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/1/30/XI_Trail_Alora_Monte_Hacho.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/30/XI_Trail_Alora_Monte_Hacho.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -292,7 +394,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/1/31/VIII_CxM_La_Polvora.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/1/31/VIII_CxM_La_Polvora.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -305,12 +412,51 @@
    "localidad": "Monachil",
    "provincia": "Granada",
    "porVueltas": false,
-   "recorridos": [],
+   "recorridos": [
+    {
+     "km": 12.7,
+     "desnivel": 920
+    },
+    {
+     "km": 8.2,
+     "desnivel": 663
+    }
+   ],
    "inscripcionDesde": null,
    "inscripcionHasta": null,
-   "estado": null,
+   "estado": "lista_espera",
    "web": "https://snowrunning.es/",
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "el reglamento",
+     "web": "https://snowrunning.es/reglamento-snow-running-sierra-nevada/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://snowrunning.es/reglamento-snow-running-sierra-nevada/",
+     "mirado": "2026-12-31"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://snowrunning.es/inscripciones-snow-running-sierra-nevada/",
+     "mirado": "2026-12-25"
+    }
+   },
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-09-30T17:00",
+     "hasta": "2027-01-20T23:59",
+     "pre": false
+    }
+   ],
+   "plazas": {
+    "total": 800,
+    "ocupadas": null,
+    "mirado": "2026-12-31"
+   }
   },
   {
    "id": "viboras-2027",
@@ -348,13 +494,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/2/6/XIII_Viboras_Trail.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/6/XIII_Viboras_Trail.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 1070,
     "ocupadas": null,
-    "mirado": "2026-12-30"
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -369,11 +520,11 @@
    "recorridos": [
     {
      "km": 26,
-     "desnivel": null
+     "desnivel": 1450
     },
     {
      "km": 10,
-     "desnivel": null
+     "desnivel": 550
     }
    ],
    "inscripcionDesde": "2026-12-04",
@@ -394,7 +545,22 @@
      "nombre": "la página de inscripción",
      "web": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/",
      "mirado": "2026-12-30"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/",
+     "mirado": "2026-12-30"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://inscripciones.croniussport.es/inscripcion/x-cxm-villa-de-zalamea-la-real-snell-2027/ficheros/?filetype=reglamento&lang=es",
+     "mirado": "2026-12-26"
     }
+   },
+   "plazas": {
+    "total": 500,
+    "ocupadas": null,
+    "mirado": "2026-12-26"
    }
   },
   {
@@ -429,7 +595,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/2/7/Carrera_Vertical_Acebuche_Kids_y_CV_Subida_a_las_Cruces.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/7/Carrera_Vertical_Acebuche_Kids_y_CV_Subida_a_las_Cruces.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -463,9 +634,27 @@
     "recorridos": {
      "nombre": "la web de la carrera",
      "web": "https://sierrablancatrail.com/",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la web de la carrera",
+     "web": "https://sierrablancatrail.com/",
+     "mirado": "2026-12-31"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.avaibooksports.com/inscripcion/sierra-blanca-trail-2027/inscripcion_datos/?cod_cuota=95926",
+     "mirado": "2026-12-31"
     }
-   }
+   },
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": null,
+     "hasta": "2027-01-31T23:59",
+     "pre": false
+    }
+   ]
   },
   {
    "id": "corbones-2027",
@@ -503,7 +692,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-26"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.tecnocrono.com/inscripcion/x-cxm-corbones-trail-la-puebla-de-cazalla-1/",
+     "mirado": "2026-12-26"
     }
    }
   },
@@ -547,7 +741,17 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/2/14/III_Trail_Montes_de_Malaga.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la web de la carrera",
+     "web": "https://www.trailmontesdemalaga.com/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "la web de la carrera",
+     "web": "https://www.trailmontesdemalaga.com/",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -578,8 +782,152 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://web.rockthesport.com/es/event/jimera-tres-trails-2027",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/jimera-tres-trails-2027",
+     "mirado": "2026-12-31"
     }
+   }
+  },
+  {
+   "id": "agujetas-villafranca-2027",
+   "confirmada": true,
+   "nombre": "XI CxM Los Agujetas de Villafranca",
+   "dia": "2027-02-21",
+   "hasta": null,
+   "localidad": "Villafranca de Córdoba",
+   "provincia": "Córdoba",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 26,
+     "desnivel": 1100
+    },
+    {
+     "km": 14.5,
+     "desnivel": 550
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": "https://masatletismo.com/2026/12/27/2027-02-21-pues-ya-esta-aqui-la-xi-cxm-de-agujetas-de-villafranca-de-cordoba/",
+   "fuente": "https://masatletismo.com/2026/12/27/2027-02-21-pues-ya-esta-aqui-la-xi-cxm-de-agujetas-de-villafranca-de-cordoba/",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": null,
+     "hasta": "2027-02-18T23:59",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "fecha": {
+     "nombre": "el reglamento",
+     "web": "https://masatletismo.com/wp-content/uploads/2026/12/Reglamento_XI_CxM_Los_Agujetas_Villafranca_2027-3.pdf",
+     "mirado": "2026-12-28"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://masatletismo.com/wp-content/uploads/2026/12/Reglamento_XI_CxM_Los_Agujetas_Villafranca_2027-3.pdf",
+     "mirado": "2026-12-28"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.masatletismoinscripciones.com/carreras",
+     "mirado": "2026-12-31"
+    }
+   }
+  },
+  {
+   "id": "el-burgo-2027",
+   "confirmada": true,
+   "nombre": "V CxM El Burgo Turón Trail",
+   "dia": "2027-02-21",
+   "hasta": null,
+   "localidad": "El Burgo",
+   "provincia": "Málaga",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": "agotadas",
+   "web": "https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx",
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-12-06T20:00",
+     "hasta": "2027-02-14T23:55",
+     "pre": false
+    }
+   ],
+   "fuentes": {
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx",
+     "mirado": "2026-12-31"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx",
+     "mirado": "2026-12-31"
+    }
+   },
+   "plazas": {
+    "total": 500,
+    "ocupadas": null,
+    "mirado": "2026-12-31"
+   }
+  },
+  {
+   "id": "sierra-de-aras-2027",
+   "confirmada": true,
+   "nombre": "IV Trail Sierra de Aras",
+   "dia": "2027-03-01",
+   "hasta": null,
+   "localidad": "Lucena",
+   "provincia": "Córdoba",
+   "porVueltas": false,
+   "recorridos": [
+    {
+     "km": 22,
+     "desnivel": 1200
+    },
+    {
+     "km": 15.8,
+     "desnivel": 600
+    }
+   ],
+   "inscripcionDesde": null,
+   "inscripcionHasta": "2027-02-25",
+   "estado": null,
+   "web": "https://masatletismo.com/2026/12/25/2027-03-01-tenemos-una-nueva-oferta-de-cxm-sierra-de-aras-trail-2027-lucena-inscribete/",
+   "fuente": "https://masatletismo.com/2026/12/25/2027-03-01-tenemos-una-nueva-oferta-de-cxm-sierra-de-aras-trail-2027-lucena-inscribete/",
+   "pasos": [],
+   "fuentes": {
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://masatletismo.com/2026/12/25/2027-03-01-tenemos-una-nueva-oferta-de-cxm-sierra-de-aras-trail-2027-lucena-inscribete/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://masatletismo.com/2026/12/25/2027-03-01-tenemos-una-nueva-oferta-de-cxm-sierra-de-aras-trail-2027-lucena-inscribete/",
+     "mirado": "2026-12-31"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://masatletismo.com/2026/12/25/2027-03-01-tenemos-una-nueva-oferta-de-cxm-sierra-de-aras-trail-2027-lucena-inscribete/",
+     "mirado": "2026-12-31"
+    }
+   },
+   "plazas": {
+    "total": 500,
+    "ocupadas": null,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -594,22 +942,42 @@
    "recorridos": [
     {
      "km": 160,
-     "desnivel": 6500
+     "desnivel": 6511,
+     "plazas": 500
     },
     {
-     "km": 80,
-     "desnivel": 3293
+     "km": 81,
+     "desnivel": 3586,
+     "plazas": 500
     },
     {
      "km": 40,
-     "desnivel": 1346
+     "desnivel": 1225,
+     "plazas": 500
     }
    ],
-   "inscripcionDesde": null,
-   "inscripcionHasta": null,
+   "inscripcionDesde": "2026-09-05",
+   "inscripcionHasta": "2026-09-15",
    "estado": null,
    "web": "https://www.clubtriton.es/cienmillassb/",
-   "fuente": "https://www.clubtriton.es/cienmillassb/"
+   "fuente": "https://www.clubtriton.es/cienmillassb/",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la web de la carrera",
+     "web": "https://www.clubtriton.es/cienmillassb/",
+     "mirado": "2026-12-30"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://www.clubtriton.es/wp-content/uploads/2026/11/Reglamento_100_Millas_Sierras_del_Bandolero_2027-c.pdf",
+     "mirado": "2026-12-30"
+    },
+    "inscripcion": {
+     "nombre": "la web de la carrera",
+     "web": "https://www.clubtriton.es/inscripciones/",
+     "mirado": "2026-12-31"
+    }
+   }
   },
   {
    "id": "canada-lobo-2027",
@@ -653,6 +1021,11 @@
      "nombre": "la página de inscripción",
      "web": "https://www.rockthesport.com/es/evento/iv-cxm-mirador-del-lobo/",
      "mirado": "2026-12-30"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/7/III_CxM_Ca%C3%B1ada_del_Lobo.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
@@ -670,12 +1043,42 @@
    "localidad": "Córdoba",
    "provincia": "Córdoba",
    "porVueltas": false,
-   "recorridos": [],
+   "recorridos": [
+    {
+     "km": 60,
+     "desnivel": null
+    }
+   ],
    "inscripcionDesde": null,
    "inscripcionHasta": "2026-12-06",
-   "estado": "cerrada",
+   "estado": null,
    "web": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027",
-   "fuente": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027"
+   "fuente": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027",
+     "mirado": "2026-12-31"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/trail-guzman-el-bueno-2027",
+     "mirado": "2026-12-31"
+    }
+   },
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2026-10-05T10:00",
+     "hasta": "2026-12-06T10:21",
+     "pre": false
+    }
+   ]
   },
   {
    "id": "hole-2027",
@@ -704,7 +1107,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/3/13/XXII_HOLE_Cxm_Trail_2027.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/13/XXII_HOLE_Cxm_Trail_2027.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -722,7 +1130,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "pinsapo-2027",
@@ -767,12 +1182,17 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://web.rockthesport.com/es/event/pinsapo-trail-yunquera",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
     },
     "recorridos": {
      "nombre": "el reglamento",
      "web": "https://rtsfiles.blob.core.windows.net/documentos/f9c17920-7c0d-4030-a99f-f8c9c5c8cf5d.pdf",
      "mirado": "2026-12-30"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/pinsapo-trail-yunquera",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
@@ -795,7 +1215,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "abades-2027",
@@ -809,15 +1236,18 @@
    "recorridos": [
     {
      "km": 35,
-     "desnivel": null
+     "desnivel": 2400,
+     "plazas": 350
     },
     {
      "km": 18,
-     "desnivel": null
+     "desnivel": 1180,
+     "plazas": 350
     },
     {
      "km": 12,
-     "desnivel": null
+     "desnivel": 725,
+     "plazas": 350
     }
    ],
    "inscripcionDesde": "2026-12-03",
@@ -837,8 +1267,23 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://rtsfiles.blob.core.windows.net/documentos/13b609eb-0596-4e2a-8ff9-c650bbe0e189.pdf",
+     "mirado": "2026-12-31"
     }
+   },
+   "plazas": {
+    "total": 1050,
+    "ocupadas": null,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -877,7 +1322,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -895,7 +1345,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "subida-lima-2027",
@@ -911,7 +1368,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "casares-2027",
@@ -949,13 +1413,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 500,
-    "ocupadas": 94,
-    "mirado": "2026-12-30"
+    "ocupadas": 106,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -994,13 +1463,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 800,
-    "ocupadas": 77,
-    "mirado": "2026-12-30"
+    "ocupadas": 78,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -1030,13 +1504,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/3/CxM_Casarabonela_2027.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/3/CxM_Casarabonela_2027.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 600,
     "ocupadas": 600,
-    "mirado": "2026-12-30"
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -1053,7 +1532,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "calamorro-2027",
@@ -1091,7 +1577,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://web.rockthesport.com/es/event/xviii-calamorro-skyrace",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://web.rockthesport.com/es/event/xviii-calamorro-skyrace",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -1109,7 +1600,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "el-santo-2027",
@@ -1147,7 +1645,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/10/VIII_CXM_El_Santo_2027.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -1183,14 +1686,19 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/10/Gauc%C3%ADn_Backyard_Ultra_2027.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/10/Gauc%C3%ADn_Backyard_Ultra_2027.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "sorteo": true,
    "plazas": {
     "total": 250,
     "ocupadas": null,
-    "mirado": "2026-12-30",
+    "mirado": "2026-12-31",
     "aprox": true
    }
   },
@@ -1223,7 +1731,7 @@
    "pasos": [
     {
      "que": "Inscripción",
-     "desde": "2026-11-11T00:00",
+     "desde": "2026-11-11T20:00",
      "hasta": "2027-04-03T23:59",
      "pre": false
     }
@@ -1232,12 +1740,17 @@
     "inscripcion": {
      "nombre": "la web de la carrera",
      "web": "https://sierradearacenatrail.com/",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
     },
     "recorridos": {
      "nombre": "la web de la carrera",
      "web": "https://sierradearacenatrail.com/",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la web de la carrera",
+     "web": "https://sierradearacenatrail.com/",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -1277,7 +1790,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -1292,12 +1810,12 @@
    "porVueltas": false,
    "recorridos": [
     {
-     "km": 21,
-     "desnivel": null
+     "km": 21.3,
+     "desnivel": 600
     },
     {
      "km": 12.2,
-     "desnivel": null
+     "desnivel": 400
     }
    ],
    "inscripcionDesde": "2026-11-18",
@@ -1317,8 +1835,23 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "el reglamento",
+     "web": "https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/ficheros/?filetype=reglamento&lang=es",
+     "mirado": "2026-12-31"
     }
+   },
+   "plazas": {
+    "total": 400,
+    "ocupadas": null,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -1357,13 +1890,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Trail_Los_Alcornocales.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 800,
-    "ocupadas": 235,
-    "mirado": "2026-12-30"
+    "ocupadas": 242,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -1402,7 +1940,12 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/24/XII_Cross_Trail_Villa_de_Teba.aspx",
+     "mirado": "2026-12-31"
     }
    }
   },
@@ -1420,7 +1963,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "tolox-2027",
@@ -1449,13 +1999,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/4/25/CxM_Tolox.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/4/25/CxM_Tolox.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 500,
     "ocupadas": null,
-    "mirado": "2026-12-30"
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -1472,7 +2027,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "XFQJ73m95toNVG38xziq",
@@ -1514,6 +2076,11 @@
      "nombre": "la web de la carrera",
      "web": "https://lalegion101.com/",
      "mirado": "2026-12-30"
+    },
+    "fecha": {
+     "nombre": "la web de la carrera",
+     "web": "https://lalegion101.com/",
+     "mirado": "2026-12-30"
     }
    }
   },
@@ -1531,7 +2098,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "bosques-sur-2027",
@@ -1542,12 +2116,54 @@
    "localidad": "Cazorla",
    "provincia": "Jaén",
    "porVueltas": false,
-   "recorridos": [],
+   "recorridos": [
+    {
+     "km": 67,
+     "desnivel": 3250
+    },
+    {
+     "km": 42,
+     "desnivel": 2174
+    },
+    {
+     "km": 21,
+     "desnivel": 1046
+    },
+    {
+     "km": 10,
+     "desnivel": null
+    }
+   ],
    "inscripcionDesde": null,
    "inscripcionHasta": null,
    "estado": null,
    "web": "https://time2run.es/ultra-trail-bosques-del-sur-2027/",
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-tras-aprobacion.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-tras-aprobacion.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-tras-aprobacion.pdf",
+     "mirado": "2026-12-30"
+    },
+    "inscripcion": {
+     "nombre": "la página de inscripción",
+     "web": "https://time2run.es/ultra-trail-bosques-del-sur-2027/",
+     "mirado": "2026-12-31"
+    },
+    "recorridos": {
+     "nombre": "la página de inscripción",
+     "web": "https://time2run.es/ultra-trail-bosques-del-sur-2027/",
+     "mirado": "2026-12-31"
+    }
+   },
+   "pasos": [
+    {
+     "que": "Inscripción",
+     "desde": "2027-02-15T10:00",
+     "hasta": null,
+     "pre": false
+    }
+   ]
   },
   {
    "id": "cerro-verdugo-2027",
@@ -1563,7 +2179,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "la-divisa-2027",
@@ -1579,7 +2202,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "tragamillas-2027",
@@ -1613,13 +2243,18 @@
     "inscripcion": {
      "nombre": "la página de inscripción",
      "web": "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx",
-     "mirado": "2026-12-30"
+     "mirado": "2026-12-31"
+    },
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx",
+     "mirado": "2026-12-31"
     }
    },
    "plazas": {
     "total": 280,
-    "ocupadas": 54,
-    "mirado": "2026-12-30"
+    "ocupadas": 56,
+    "mirado": "2026-12-31"
    }
   },
   {
@@ -1636,7 +2271,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "guadiana-2027",
@@ -1652,7 +2294,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "alfajor-2027",
@@ -1668,7 +2317,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "alhaurin-luna-2027",
@@ -1684,7 +2340,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "la-mocha-2027",
@@ -1700,7 +2363,38 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "castil-de-campos-2027",
+   "confirmada": true,
+   "nombre": "XV CxM de Castil de Campos y V Trail Nocturno",
+   "dia": "2027-07-31",
+   "hasta": null,
+   "localidad": "Castil de Campos",
+   "provincia": "Córdoba",
+   "porVueltas": false,
+   "recorridos": [],
+   "inscripcionDesde": null,
+   "inscripcionHasta": null,
+   "estado": null,
+   "web": "https://www.dorsalchip.es/carrera/2027/7/31/XV_CxM_y_V_TRAIL_NOCTURNO.aspx",
+   "fuente": "https://www.dorsalchip.es/carrera/2027/7/31/XV_CxM_y_V_TRAIL_NOCTURNO.aspx",
+   "pasos": [],
+   "fuentes": {
+    "fecha": {
+     "nombre": "la página de inscripción",
+     "web": "https://www.dorsalchip.es/carrera/2027/7/31/XV_CxM_y_V_TRAIL_NOCTURNO.aspx",
+     "mirado": "2026-12-31"
+    }
+   }
   },
   {
    "id": "corrales-2027",
@@ -1716,7 +2410,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "almargen-2027",
@@ -1732,7 +2433,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "pontones-2027",
@@ -1757,7 +2465,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "venado-2027",
@@ -1773,7 +2488,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "califa-2027",
@@ -1789,7 +2511,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "valverde-2027",
@@ -1805,7 +2534,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "pozo-moros-2027",
@@ -1821,7 +2557,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "alcaparain-2027",
@@ -1837,7 +2580,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "pueblos-blancos-2027",
@@ -1853,7 +2603,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "turdetania-2027",
@@ -1869,7 +2626,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "becerro-2027",
@@ -1885,7 +2649,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "el-campillo-2027",
@@ -1901,7 +2672,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "ronquillo-2027",
@@ -1917,7 +2695,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "guadiaro-2027",
@@ -1933,7 +2718,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "odiel-2027",
@@ -1949,7 +2741,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "huella-alex-2027",
@@ -1965,7 +2764,14 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   },
   {
    "id": "beas-2027",
@@ -1981,8 +2787,178 @@
    "inscripcionHasta": null,
    "estado": null,
    "web": null,
-   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf"
+   "fuente": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+   "fuentes": {
+    "fecha": {
+     "nombre": "la federación",
+     "web": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027.pdf",
+     "mirado": "2026-12-30"
+    }
+   }
   }
  ],
- "dudas": []
+ "dudas": [
+  {
+   "id": "adamuz-dia-2027",
+   "carreraId": "adamuz-2027",
+   "texto": "La federación pone Adamuz el sábado 23 de enero. El Ayuntamiento dice que el sábado 23 es el senderismo y que las carreras son el domingo 24.",
+   "opciones": [
+    {
+     "dia": "2027-01-24"
+    },
+    {
+     "dia": "2027-01-23"
+    }
+   ],
+   "dicen": [
+    {
+     "quien": "La federación",
+     "que": "23 de enero"
+    },
+    {
+     "quien": "El Ayuntamiento de Adamuz",
+     "que": "Senderismo el sábado 23; carreras el domingo 24"
+    }
+   ]
+  }
+ ],
+ "miradas": 38,
+ "sinMirar": [
+  {
+   "id": "sonrisa-rafa-vertikal-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "montecorto-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "ubrique-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "morante-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "subida-lima-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "la-zarza-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "calvario-dragon-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "irippo-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "algeciras-capitan-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "puntademo-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "cerro-verdugo-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "la-divisa-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "ruta-agua-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "guadiana-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "alfajor-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "alhaurin-luna-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "la-mocha-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "corrales-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "almargen-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "pontones-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "venado-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "califa-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "valverde-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "pozo-moros-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "alcaparain-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "pueblos-blancos-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "turdetania-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "becerro-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "el-campillo-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "ronquillo-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "guadiaro-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "odiel-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "huella-alex-2027",
+   "desde": "2026-12-30"
+  },
+  {
+   "id": "beas-2027",
+   "desde": "2026-12-30"
+  }
+ ]
 }
