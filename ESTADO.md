@@ -4,7 +4,7 @@
 | Día | Abiertas | Datos cambiados | Nuevas | Dudas | Sin mirar |
 |---|---|---|---|---|---|
 | 30-dic-2026 (de prueba, a mano) | 31 | — | 7 | 0 | — |
-| 31-dic-2026 (completa, a mano) | 38 | 14 carreras, más las plazas ocupadas de 5 | 4 | 1 | 34 |
+| 31-dic-2026 (completa, a mano) | 38 | 11 carreras, más las plazas ocupadas de 5 | 4 | 1 | 34 |
 
 ## Última: 31-dic-2026
 - **Nuevas:** El Burgo (llena), Castil de Campos, Los Agujetas de Villafranca y Sierra de Aras (Lucena).
